@@ -36,3 +36,15 @@
     transform: rotate(360deg);
   }
 }
+
+.input-gap{
+  margin-right: 10px;
+  padding: 5px;
+  text-align: center;
+}
+
+.form-container{
+  margin-top: 24px;
+  display: flex;
+  align-items: center;
+}
